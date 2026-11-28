@@ -1,0 +1,20 @@
+2026-11-05 18:01:55  start s07_ring_foxli.py on DESKTOP-QNIHO3D, env meep_mpi, 8 threads
+==============================================================================
+s07  two beams l = +1, -1 -> merged -> 150 lambda -> ring cavity (pass l = +1), 276 GHz
+==============================================================================
+   beam A (Gaussian)            1.0000 W
+   beam B (Gaussian)            1.0000 W
+   after SPP l = +1             0.9031 W
+   after SPP l = -1             0.9029 W
+   merged (beam splitter)       0.8991 W
+   propagation grid 525 x 525, dx = 0.434 mm (0.4 lambda), window 228 mm
+   at M1 after 162.9 mm: 0.8900 W
+   pass 1: 465 laps (entered the cavity 0.0203 W)  (11 s)
+   operating point: lap longer by -108.813 um (l = +1 strongest at the output)
+
+   at the operating point:
+      l = +1: 0.4418 W in -> 0.3770 W out (T = 0.853)
+      l = -1: 0.4418 W in -> 6.10e-05 W out (T = 1.38e-04)  -> rejection 37.9 dB
+      transmitted beam: 0.3771 W, 99.98 % l = +1;  reflected 0.4751 W;  circulating at M1 16.223 W
+   wrote outputs/fields/mon_*.npz, outputs/ring/scan.npz, results.json  (17 s)
+2026-11-05 18:02:12  end s07_ring_foxli.py

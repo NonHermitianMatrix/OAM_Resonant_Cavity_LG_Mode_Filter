@@ -1,0 +1,23 @@
+2026-11-28 14:34:01  start s10_beam_widths.py on DESKTOP-QNIHO3D, env meep_mpi, 8 threads
+==============================================================================
+s10  beam radius from the start of the beams to the end
+==============================================================================
+   a  SPPs -> M1: 56 points
+   b  one lap of the ring: 194 points
+   c, d  after M4 and after M1: 56 + 56 points
+   beam radius sqrt(2 <r^2>) in mm  (= w for a Gaussian, sqrt2 w for an l = +-1 ring)
+   after the merge, A = l > 0 part, B = l < 0 part; share = fraction of the beam's power
+   
+   checkpoint                   beam A   beam B    whole   share A   share B
+   1  start: beams A, B           5.98     5.98        -      100%      100%
+   2  after the SPPs              6.01     6.01        -      100%      100%
+   3  merged                      6.01     6.01     6.01       50%       50%
+   4  at M1 (outside)            25.30    25.31    25.27       50%       50%
+   5  inside, at M1              20.69    23.34    20.69      100%   0.0165%
+   6  at the prisms               5.70     6.69     5.70      100%   0.0162%
+   7  transmitted (at M4)        20.68    21.92    20.68      100%   0.0162%
+   8  reflected (at M1)          61.75    25.20    28.78     6.08%     93.9%
+   
+   along the path: from the SPPs to M1 the radius grows from 6.01 to 25.27 mm; inside the ring it is smallest at the prisms (5.70 mm) and largest at M2/M3 (23.25 mm)
+   wrote /home/rsara/pump_probe/pump_probe_simulation/OAM_qespresso_phonopy_meep_lsign_filter/outputs/figs/s10_beam_widths.png and outputs/beam_widths.txt
+2026-11-28 14:34:12  end s10_beam_widths.py

@@ -1,0 +1,46 @@
+&control
+  calculation = 'scf'
+  prefix = 'pe'
+  outdir = './tmp'
+  pseudo_dir = '/home/rsara/pump_probe/pump_probe_simulation/OAM_folter_qespresso_phonopy_meep/inputs/pseudo'
+  tprnfor = .true.
+  tstress = .true.
+  forc_conv_thr = 1.0d-04
+  etot_conv_thr = 1.0d-8
+  nstep = 200
+/
+&system
+  ibrav = 0
+  nat = 12
+  ntyp = 2
+  ecutwfc = 45.0
+  ecutrho = 360.0
+  occupations = 'fixed'
+  vdw_corr = 'grimme-d2'
+/
+&electrons
+  conv_thr = 1.0d-12
+  mixing_beta = 0.5
+/
+ATOMIC_SPECIES
+  C  12.0110 c_pbe_v1.2.uspp.F.UPF
+  H  1.0080 h_pbe_v1.4.uspp.F.UPF
+CELL_PARAMETERS angstrom
+     7.417000141    0.000000000    0.000000000
+     0.000000000    4.945002998    0.000000000
+     0.000000000    0.000000000    2.546997848
+ATOMIC_POSITIONS angstrom
+  C     0.196972312    0.370804459    0.636750000
+  H     1.291357379    0.545640317    0.636750000
+  H    -0.273116636    1.374578540    0.636750000
+  C    -0.196972312   -0.370804459    1.910250000
+  H     0.273116636   -1.374578540    1.910250000
+  H    -1.291357379   -0.545640317    1.910250000
+  C     3.511527688    2.843304459    0.636750000
+  H     3.981616636    3.847078540    0.636750000
+  H     2.417142621    3.018140317    0.636750000
+  C     3.905472312    2.101695541    1.910250000
+  H     4.999857379    1.926859683    1.910250000
+  H     3.435383364    1.097921460    1.910250000
+K_POINTS automatic
+  3 5 8 0 0 0

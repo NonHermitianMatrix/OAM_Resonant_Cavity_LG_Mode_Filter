@@ -1,0 +1,21 @@
+2026-11-28 14:33:52  start s06_ring_design.py on DESKTOP-QNIHO3D, env meep_mpi, 8 threads
+==============================================================================
+s06  ring cavity design at 276 GHz: pass l = +1, rotation 90 deg per lap
+==============================================================================
+   M1, M4 (Meep Bragg mirror): |r|^2 = 0.9766, |t|^2 = 0.0233;  M2, M3: R = 0.999;  prisms: T = 1
+   power left after one lap 0.9518 -> finesse F = 127.1
+   merged beam (combiner = splitter): 0.8836 W in the cavity modes; largest:
+      LG(p=0, l=-1):  46.76 %
+      LG(p=0, l=+1):  46.76 %
+      LG(p=2, l=-1):   1.73 %
+      LG(p=2, l=+1):   1.73 %
+      LG(p=4, l=+1):   0.32 %
+      LG(p=4, l=-1):   0.32 %
+
+   2558 rings keep the waist z_R = 51.83 mm at the prisms; chosen: Gouy phase per lap psi = 0.9107 pi, leak of all other modes 2.86e-04
+   curved mirrors M2, M3: radius R_c = 2f = 383.94 mm;  arms: M1->M2 = M3->M4 = 21.72 mm, M2->M3 = 187.11 mm, M4->prisms->M1 = 325.86 mm;  lap L = 556.42 mm
+   FSR = c/L = 538.78 MHz, linewidth = FSR/F = 4.24 MHz;  mode waist w_b = 4.233 mm at the prisms; spot at M1/M4 13.96 mm, at M2/M3 15.66 mm;  mirror radius 51.7 mm
+   l = -1 (p = 0) is 3.142 rad off resonance -> transmitted 1.53e-04 of the l = +1 peak
+
+   wrote /home/rsara/pump_probe/pump_probe_simulation/OAM_qespresso_phonopy_meep_lsign_filter/outputs/ring/ring_design.json and outputs/figs/s06_ring_design.png
+2026-11-28 14:33:56  end s06_ring_design.py

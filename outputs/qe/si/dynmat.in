@@ -1,0 +1,7 @@
+&input
+  fildyn = 'si.dyn1'
+  asr = 'crystal'
+  lperm = .true.
+  filout = 'dynmat.modes'
+  fileig = 'dynmat.eig'
+/

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/rsara/pump_probe/pump_probe_simulation/OAM_qespresso_phonopy_meep_lsign_filter/s08_figures.py", line 167, in <module>
+    plot(dL[o][sel[o]], P[o, Ls == l][:, 0][sel[o]], color=c, lw=1.4, label=f"l = {l:+d}")
+                        ~~~~~~~~~~~~~^^^^^^
+IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed

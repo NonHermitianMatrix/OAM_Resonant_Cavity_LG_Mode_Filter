@@ -1,0 +1,15 @@
+{
+ "materials": {
+  "status": "copied",
+  "source": "/home/rsara/pump_probe/pump_probe_simulation/OAM_filter_quespresso_phonopy_meep_broadtonarrowband_conversion",
+  "note": "older file without fingerprint: damping, density, resistivity, vdW match"
+ },
+ "slab": {
+  "status": "copied",
+  "source": "/home/rsara/pump_probe/pump_probe_simulation/OAM_filter_quespresso_phonopy_meep_broadtonarrowband_conversion"
+ },
+ "mirror": {
+  "status": "copied",
+  "source": "/home/rsara/pump_probe/pump_probe_simulation/OAM_filter_quespresso_phonopy_meep_broadtonarrowband_conversion"
+ }
+}

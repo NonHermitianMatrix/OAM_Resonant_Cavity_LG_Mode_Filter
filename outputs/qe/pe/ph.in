@@ -1,0 +1,12 @@
+pe phonons and dielectric response at Gamma
+&inputph
+  prefix = 'pe'
+  outdir = './tmp'
+  fildyn = 'pe.dyn'
+  ldisp = .true.
+  nq1 = 1, nq2 = 1, nq3 = 1
+  epsil = .true.
+  tr2_ph = 1.0d-16
+  alpha_mix(1) = 0.3
+  recover = RECOVER
+/

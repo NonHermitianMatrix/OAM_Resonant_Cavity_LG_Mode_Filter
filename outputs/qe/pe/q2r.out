@@ -1,0 +1,90 @@
+
+     Program Q2R v.7.0 starts on 17Oct2026 at 17:33:26 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on       1 processor cores
+     Number of MPI processes:                 1
+     Threads/MPI process:                     1
+
+     MPI processes distributed on     1 nodes
+     38580 MiB available memory on the printing compute node when the environment starts
+
+
+     reading grid info from file pe.dyn0    
+  reading force constants from file pe.dyn1
+ macroscopic fields = T
+   2.35986   0.00000   0.00000
+   0.00000   2.41912   0.00000
+   0.00000   0.00000   2.58706
+  na=            1
+   0.18283  -0.05637   0.00000
+  -0.03530   0.15118   0.00000
+   0.00000   0.00000  -0.02285
+  na=            2
+  -0.21930  -0.03413   0.00000
+  -0.08091   0.05498   0.00000
+   0.00000   0.00000   0.00722
+  na=            3
+   0.03580   0.10432  -0.00000
+   0.12909  -0.20674   0.00000
+   0.00000   0.00000   0.01024
+  na=            4
+   0.18283  -0.05637   0.00000
+  -0.03530   0.15118   0.00000
+   0.00000   0.00000  -0.02285
+  na=            5
+   0.03580   0.10432   0.00000
+   0.12909  -0.20674   0.00000
+   0.00000   0.00000   0.01024
+  na=            6
+  -0.21930  -0.03413  -0.00000
+  -0.08091   0.05498   0.00000
+   0.00000   0.00000   0.00722
+  na=            7
+   0.18283   0.05637   0.00000
+   0.03530   0.15118   0.00000
+   0.00000   0.00000  -0.02285
+  na=            8
+   0.03580  -0.10432  -0.00000
+  -0.12909  -0.20674   0.00000
+   0.00000   0.00000   0.01024
+  na=            9
+  -0.21930   0.03413  -0.00000
+   0.08091   0.05498   0.00000
+   0.00000   0.00000   0.00722
+  na=           10
+   0.18283   0.05637   0.00000
+   0.03530   0.15118   0.00000
+   0.00000   0.00000  -0.02285
+  na=           11
+  -0.21930   0.03413  -0.00000
+   0.08091   0.05498   0.00000
+  -0.00000   0.00000   0.00722
+  na=           12
+   0.03580  -0.10432   0.00000
+  -0.12909  -0.20674   0.00000
+   0.00000   0.00000   0.01024
+Norm of the difference between old and new effective charges:    0.00630079529154284768
+  nqs=            1
+ q=   0.00000000  0.00000000  0.00000000
+
+      q-space grid ok, #points =    1
+
+      fft-check success (sum of imaginary terms < 10^-12)
+
+     Q2R          :      0.00s CPU      0.00s WALL
+
+
+   This run was terminated on:  17:33:26  17Oct2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

@@ -1,0 +1,92 @@
+
+     Program DYNMAT v.7.0 starts on 17Oct2026 at 17:33:26 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on       1 processor cores
+     Number of MPI processes:                 1
+     Threads/MPI process:                     1
+
+     MPI processes distributed on     1 nodes
+     38581 MiB available memory on the printing compute node when the environment starts
+
+
+     Reading Dynamical Matrix from file pe.dyn1
+     ...Force constants read
+     ...epsilon and Z* read
+     Acoustic Sum Rule: || Z*(ASR) - Z*(orig)|| =    6.300795E-03
+     Acoustic Sum Rule: ||dyn(ASR) - dyn(orig)||=    8.808488E-05
+     A direction for q was not specified:TO-LO splitting will be absent
+
+     Polarizability (A^3 units)
+     multiply by 0.673348 for Clausius-Mossotti correction
+        10.109016    0.000000    0.000000
+         0.000000   10.549536    0.000000
+         0.000000    0.000000   11.797964
+
+     IR activities are in (D/A)^2/amu units
+
+# mode   [cm-1]    [THz]      IR
+    1     -0.00   -0.0000    0.0000
+    2     -0.00   -0.0000    0.0000
+    3      0.00    0.0000    0.0000
+    4     21.44    0.6426    0.0000
+    5     28.36    0.8501    0.0013
+    6     41.74    1.2514    0.0010
+    7     48.46    1.4529    0.0000
+    8     88.63    2.6569    0.0000
+    9    686.40   20.5777    0.0705
+   10    691.12   20.7193    0.2741
+   11   1025.34   30.7388    0.0000
+   12   1028.71   30.8399    0.0005
+   13   1049.89   31.4748    0.0000
+   14   1051.10   31.5111    0.0000
+   15   1115.09   33.4296    0.0000
+   16   1117.34   33.4971    0.0000
+   17   1149.36   34.4570    0.0236
+   18   1150.79   34.4998    0.0000
+   19   1152.19   34.5419    0.0000
+   20   1158.06   34.7179    0.0000
+   21   1262.01   37.8341    0.0000
+   22   1265.06   37.9256    0.0000
+   23   1344.37   40.3032    0.0000
+   24   1346.60   40.3700    0.0000
+   25   1395.27   41.8292    0.0000
+   26   1417.81   42.5048    0.0000
+   27   1432.69   42.9510    0.3948
+   28   1451.48   43.5141    0.2695
+   29   2934.48   87.9735    0.0000
+   30   2939.65   88.1285    0.0000
+   31   2952.76   88.5214    0.8436
+   32   2957.39   88.6602    5.0999
+   33   2968.67   88.9984    0.0000
+   34   2971.69   89.0891    0.0000
+   35   3010.63   90.2565    4.5092
+   36   3012.70   90.3185    0.9290
+
+Electronic dielectric permittivity tensor (F/m units)
+         2.359864    0.000000    0.000000
+         0.000000    2.419122    0.000000
+         0.000000    0.000000    2.587061
+
+ ... with zone-center polar mode contributions
+         2.426003    0.000000    0.000000
+         0.000000    2.456310    0.000000
+         0.000000    0.000000    2.587479
+
+
+     DYNMAT       :      0.03s CPU      0.03s WALL
+
+
+   This run was terminated on:  17:33:26  17Oct2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

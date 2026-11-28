@@ -1,0 +1,17 @@
+l-sign filter at 276 GHz: beams l = +1 and -1 (1 W each), merged, 150 lambda, ring cavity with 90 deg image rotation passing l = +1
+ring: lap 556.4 mm, curved mirrors R = 383.9 mm, finesse 127.1, FSR 538.8 MHz, linewidth 4.24 MHz
+
+checkpoint                          power (W) % of input    l=+1 %    l=-1 %  main l radius (mm)
+beam A (Gaussian)                           1      50.00      0.00      0.00      +0        5.99
+beam B (Gaussian)                           1      50.00      0.00      0.00      +0        5.99
+after SPP l = +1                       0.9031      45.16     98.82      0.01      +1        5.99
+after SPP l = -1                       0.9029      45.15      0.01     98.82      -1        5.99
+merged (beam splitter)                 0.8991      44.95     49.42     49.42      +1        5.99
+at M1, 150 lambda later                  0.89      44.50     49.75     49.75      +1       27.16
+inside the ring (at M1)                 16.22     811.15     99.98      0.02      +1       20.69
+inside the ring (at the prisms)         15.81     790.54     99.98      0.02      +1        5.70
+transmitted (out of M4)                0.3771      18.85     99.98      0.02      +1       20.68
+reflected (back from M1)               0.4751      23.76      5.76     93.32      -1       31.75
+
+transmission of l = +1: 0.8533;  of l = -1: 1.38e-04;  rejection 37.9 dB
+the transmitted beam is 99.98 % l = +1; the reflected beam carries the l = -1 light

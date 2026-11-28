@@ -1,0 +1,8 @@
+==============================================================================
+s00_reuse  QE / Phonopy / Meep results of earlier runs
+==============================================================================
+   searching this folder and 6 other folder(s): OAM_filter_quespresso_phonopy_meep_broadtonarrowband_conversion, OAM_filter_qespresso_phonopy_meep_higher_orders, OAM_folter_qespresso_phonopy_meep, OAM_filter, chlinochlore_al, chlinochlore_plane_wave_int
+   QE + Phonopy eps(f) of HDPE and Si (s01-s03)   REUSED from /home/rsara/pump_probe/pump_probe_simulation/OAM_filter_quespresso_phonopy_meep_broadtonarrowband_conversion  (older file without fingerprint: damping, density, resistivity, vdW match)
+   Meep slab check (s04)                          REUSED from /home/rsara/pump_probe/pump_probe_simulation/OAM_filter_quespresso_phonopy_meep_broadtonarrowband_conversion
+   Meep broadband mirror (s05)                    REUSED from /home/rsara/pump_probe/pump_probe_simulation/OAM_filter_quespresso_phonopy_meep_broadtonarrowband_conversion
+   steps skipped because their results are reused: s01 s02 s03 s04 s05
