@@ -87,5 +87,5 @@ Shared code: `oam_common.py`, `ls_common.py`. `run_py.sh` runs one step.
 1. S. Wei, S. K. Earl, J. Lin, S. S. Kou and X.-C. Yuan, "Active sorting of orbital angular momentum states of light with a cascaded tunable resonator", *Light: Science & Applications* **9**, 10 (2020). https://doi.org/10.1038/s41377-020-0243-x
 2. J. Leach, M. J. Padgett, S. M. Barnett, S. Franke-Arnold and J. Courtial, "Measuring the orbital angular momentum of a single photon", *Physical Review Letters* **88**, 257901 (2002). https://doi.org/10.1103/PhysRevLett.88.257901
 
-* Claude (Anthropic's AI assistant) wrote the code in this repository as numbered steps, to my specifications. It started from my Meep script for the staircase SPP and from the structure of my clinochlore THz pipeline. I specified each simulation, ran it and reviewed the results.
+* Claude (Anthropic's AI assistant) wrote the code in this repository as numbered steps by combining the relevant scripts from my simulations testing the resonant cavity. It also my Meep script for the staircase SPP and from the structure of my clinochlore THz pipeline.
 * Software: Quantum ESPRESSO 7.0, Phonopy 4.4.0, Meep (MPI build), NumPy, SciPy, Matplotlib.
